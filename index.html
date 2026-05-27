@@ -1,170 +1,1442 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Resume Wildan N</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" />
-    <link rel="stylesheet" href="index.css" />
-  </head>
-  <body>
-    <div class="main-container">
-      <div class="wrapper">
-        <div class="box"></div>
-        <div class="img"></div>
-        <span class="text">Hai,</span>
-        <div class="pic"></div>
-        <span class="text-2">Wildan is here!</span
-        ><span class="text-3"
-          >I ‘m a Native Android Developer and i’ve been working on it since
-          2018<br />Here are my journey...</span
-        >
-        <a href="https://www.linkedin.com/in/wildanafian"><div class="img-2"></div></a>
-        <a href="https://medium.com/@wildfian8"><div class="img-3"></div></a>
-        <a href="https://github.com/Wildanafian"><div class="pic-2"></div></a>
-        <a href="https://www.behance.net/wildannafian"><div class="pic-3"></div></a>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Wildan Nafian — Senior Mobile Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #f0f9ff;
+    --bg2: #ffffff;
+    --bg3: #e0f2fe;
+    --border: rgba(6,148,162,0.12);
+    --border2: rgba(6,148,162,0.22);
+    --text: #0c1a2e;
+    --text2: #3d5a73;
+    --text3: #8aafc8;
+    --accent: #0284c7;
+    --accent2: #0369a1;
+    --accent-glow: rgba(2,132,199,0.09);
+    --accent-light: #e0f2fe;
+    --cyan: #06b6d4;
+    --green: #059669;
+    --amber: #d97706;
+    --pink: #db2777;
+    --mono: 'DM Mono', monospace;
+    --sans: 'DM Sans', sans-serif;
+    --display: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 clamp(1.5rem, 5vw, 4rem);
+    height: 64px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(240,249,255,0.92);
+    backdrop-filter: blur(12px);
+  }
+
+  .nav-logo {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+
+  .nav-logo span { color: var(--accent); }
+
+  .nav-links {
+    display: flex; gap: 2rem; list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text2);
+    font-family: var(--mono);
+    letter-spacing: 0.03em;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a.active { color: var(--accent); font-weight: 500; }
+
+  .nav-cta {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    color: #fff;
+    background: linear-gradient(90deg, #06b6d4, #0284c7);
+    border: none;
+    padding: 7px 18px;
+    border-radius: 6px;
+    transition: opacity 0.2s, transform 0.15s;
+    display: flex; align-items: center;
+  }
+
+  .nav-cta:hover { opacity: 0.88; transform: translateY(-1px); color: #fff; }
+
+  /* ─── HERO ─── */
+  #hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    padding: 100px clamp(1.5rem, 5vw, 4rem) 80px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(160deg, #e0f9fc 0%, #e8f4ff 50%, #f0f9ff 100%);
+  }
+
+  .hero-grid-bg {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(6,182,212,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(6,182,212,0.06) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black, transparent);
+  }
+
+  .hero-glow {
+    position: absolute;
+    width: 600px; height: 600px;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(6,182,212,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    position: relative; z-index: 1;
+    max-width: 1000px;
+  }
+
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--accent);
+    border: 1px solid rgba(6,182,212,0.3);
+    background: rgba(6,182,212,0.08);
+    padding: 4px 12px;
+    border-radius: 100px;
+    margin-bottom: 2rem;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-tag::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--green);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  .hero-name {
+    font-family: var(--display);
+    font-size: clamp(3rem, 8vw, 6.5rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: var(--text);
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-name .accent { color: var(--accent); }
+
+  .hero-title {
+    font-family: var(--display);
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    font-weight: 400;
+    color: var(--text2);
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+
+  .hero-desc {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--text2);
+    max-width: 560px;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-desc strong { color: var(--text); font-weight: 500; }
+
+  .hero-stats {
+    display: none;
+    gap: 2.5rem;
+    margin-bottom: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .hero-stat-num {
+    font-family: var(--display);
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text);
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+
+  .hero-stat-num span { color: var(--accent); }
+
+  .hero-stat-label {
+    font-size: 12px;
+    color: var(--text3);
+    font-family: var(--mono);
+    letter-spacing: 0.05em;
+    margin-top: 4px;
+  }
+
+  .hero-actions {
+    display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    color: #fff;
+    background: linear-gradient(90deg, #06b6d4, #0284c7);
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    transition: opacity 0.2s, transform 0.15s;
+  }
+
+  .btn-primary:hover { opacity: 0.85; transform: translateY(-1px); }
+
+  .btn-secondary {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    color: var(--text2);
+    border: 1px solid var(--border2);
+    padding: 10px 24px;
+    border-radius: 6px;
+    transition: color 0.2s, border-color 0.2s;
+  }
+
+  .btn-secondary:hover { color: var(--text); border-color: var(--text3); }
+
+  .hero-socials {
+    display: flex; gap: 1rem;
+    margin-left: 0.5rem;
+  }
+
+  .social-link {
+    width: 38px; height: 38px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text3);
+    font-size: 16px;
+    transition: color 0.2s, border-color 0.2s, background 0.2s;
+  }
+
+  .social-link:hover {
+    color: var(--accent);
+    border-color: rgba(2,132,199,0.25);
+    background: var(--accent-glow);
+  }
+
+  .social-link svg { width: 16px; height: 16px; }
+
+  /* ─── SECTIONS ─── */
+  section {
+    padding: 80px clamp(1.5rem, 5vw, 4rem);
+  }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--cyan);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title {
+    font-family: var(--display);
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--text);
+    margin-bottom: 3rem;
+    line-height: 1.1;
+  }
+
+  .section-title em {
+    font-style: normal;
+    color: var(--text3);
+  }
+
+  /* ─── ABOUT ─── */
+  #about { border-top: 1px solid var(--border); }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .about-text p {
+    color: var(--text2);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 1.2rem;
+  }
+
+  .about-text p strong { color: var(--text); font-weight: 500; }
+
+  .highlight-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    border-left: 3px solid var(--accent);
+  }
+
+  .highlight-card p {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--text2);
+    line-height: 1.7;
+    font-style: italic;
+  }
+
+  .about-achievements {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .achievement {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .achievement:hover {
+    border-color: rgba(2,132,199,0.18);
+    background: var(--bg3);
+  }
+
+  .achievement-icon {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .achievement-num {
+    font-family: var(--display);
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--text);
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+
+  .achievement-num .col { color: var(--accent); }
+
+  .achievement-desc {
+    font-size: 13px;
+    color: var(--text3);
+    margin-top: 4px;
+    font-family: var(--mono);
+  }
+
+  /* ─── EXPERIENCE ─── */
+  #experience { border-top: 1px solid var(--border); }
+
+  .exp-timeline {
+    position: relative;
+    max-width: 800px;
+  }
+
+  .exp-timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(180deg, #06b6d4 0%, var(--border) 60%, transparent 100%);
+  }
+
+  .exp-item {
+    position: relative;
+    padding-left: 2.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .exp-item:last-child { padding-bottom: 0; }
+
+  .exp-dot {
+    position: absolute;
+    left: -5px;
+    top: 8px;
+    width: 11px; height: 11px;
+    background: var(--accent);
+    border-radius: 50%;
+    border: 2px solid var(--bg);
+    box-shadow: 0 0 12px rgba(2,132,199,0.22);
+  }
+
+  .exp-item.past .exp-dot {
+    background: var(--bg3);
+    border-color: var(--border2);
+    box-shadow: none;
+  }
+
+  .exp-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0.4rem;
+    flex-wrap: wrap;
+  }
+
+  .exp-period {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text3);
+    letter-spacing: 0.05em;
+  }
+
+  .exp-badge {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.05em;
+    padding: 2px 8px;
+    border-radius: 100px;
+    background: rgba(2,132,199,0.1);
+    color: var(--accent);
+    border: 1px solid rgba(2,132,199,0.18);
+  }
+
+  .exp-badge.current { background: rgba(5,150,105,0.1); color: var(--green); border-color: rgba(5,150,105,0.25); }
+
+  .exp-role {
+    font-family: var(--display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.02em;
+    margin-bottom: 2px;
+  }
+
+  .exp-company {
+    font-size: 13px;
+    color: var(--text2);
+    margin-bottom: 1rem;
+  }
+
+  .exp-company a { color: var(--accent); }
+
+  .exp-bullets {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .exp-bullets li {
+    font-size: 14px;
+    color: var(--text2);
+    line-height: 1.6;
+    padding-left: 1.2rem;
+    position: relative;
+  }
+
+  .exp-bullets li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 12px;
+    top: 2px;
+  }
+
+  .exp-bullets li strong { color: var(--text); font-weight: 500; }
+
+  /* ─── PROJECTS ─── */
+  #projects { border-top: 1px solid var(--border); }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .project-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: border-color 0.25s, background 0.25s, transform 0.2s;
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .project-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .project-card:hover {
+    border-color: rgba(2,132,199,0.18);
+    background: var(--bg3);
+    transform: translateY(-2px);
+  }
+
+  .project-card:hover::before { opacity: 1; }
+
+  .project-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+  }
+
+  .project-img {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    max-height: 320px;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .project-img:has(.img-placeholder) {
+    background: linear-gradient(135deg, var(--bg3) 0%, #cceeff 100%);
+    border: 1.5px dashed var(--border2);
+  }
+
+  .project-img img {
+    width: 100%; height: 100%;
+    object-fit: contain;
+    border-radius: 7px;
+  }
+
+  .project-img .img-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: var(--text3);
+  }
+
+  .project-img .img-placeholder svg {
+    width: 28px; height: 28px;
+    opacity: 0.45;
+  }
+
+  .project-img .img-placeholder span {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    opacity: 0.55;
+  }
+
+  .project-store-link {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.05em;
+    color: var(--text3);
+    border: 1px solid var(--border);
+    padding: 3px 8px;
+    border-radius: 4px;
+    transition: color 0.2s, border-color 0.2s;
+  }
+
+  .project-store-link:hover { color: var(--accent); border-color: rgba(2,132,199,0.22); }
+
+  .project-name {
+    font-family: var(--display);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+
+  .project-bank {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text3);
+    margin-bottom: 0.75rem;
+  }
+
+  .project-desc {
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--text2);
+    margin-bottom: 1rem;
+  }
+
+  .project-tags {
+    display: flex; flex-wrap: wrap; gap: 6px;
+  }
+
+  .tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.04em;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: var(--bg3);
+    color: var(--text3);
+    border: 1px solid var(--border);
+  }
+
+  /* ─── DESIGN ─── */
+  #design { border-top: 1px solid var(--border); }
+
+  .design-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .design-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.25s, background 0.25s, transform 0.2s;
+    cursor: default;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .design-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 10;
+  }
+
+  .design-card:hover {
+    border-color: rgba(2,132,199,0.18);
+    background: var(--bg3);
+    transform: translateY(-2px);
+  }
+
+  .design-card:hover::before { opacity: 1; }
+
+  .design-img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--bg3);
+  }
+
+  .design-img img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .design-card-content {
+    padding: 1.5rem 2rem 2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .design-header {
+    margin-bottom: 1rem;
+  }
+
+  .design-title {
+    font-family: var(--display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+
+  .design-type {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text3);
+  }
+
+  .design-desc {
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--text2);
+    margin-bottom: 1.25rem;
+    flex: 1;
+  }
+
+  .design-tags {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    margin-bottom: 1.5rem;
+  }
+
+  .design-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    border: 1px solid rgba(2,132,199,0.22);
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: color 0.2s, border-color 0.2s, background 0.2s;
+    width: fit-content;
+  }
+
+  .design-link:hover {
+    color: #fff;
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+
+  .design-link svg { width: 14px; height: 14px; }
+
+  /* ─── SKILLS ─── */
+  #skills { border-top: 1px solid var(--border); }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .skill-group {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+
+  .skill-group-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    color: var(--text3);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  .skill-group-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .skill-chips {
+    display: flex; flex-wrap: wrap; gap: 6px;
+  }
+
+  .skill-chip {
+    font-family: var(--mono);
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 5px;
+    border: 1px solid var(--border2);
+    color: var(--text2);
+    background: var(--bg3);
+    transition: color 0.2s, border-color 0.2s, background 0.2s;
+  }
+
+  .skill-chip:hover {
+    color: var(--accent);
+    border-color: rgba(2,132,199,0.25);
+    background: var(--accent-glow);
+  }
+
+  .skill-chip.primary {
+    color: var(--accent);
+    border-color: rgba(2,132,199,0.22);
+    background: rgba(29,78,216,0.07);
+  }
+
+  /* ─── CONTACT / FOOTER ─── */
+  #contact {
+    border-top: 1px solid var(--border);
+    text-align: center;
+  }
+
+  .contact-title {
+    font-family: var(--display);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: var(--text);
+    margin-bottom: 0.75rem;
+    line-height: 1.1;
+  }
+
+  .contact-sub {
+    font-size: 15px;
+    color: var(--text2);
+    max-width: 480px;
+    margin: 0 auto 2rem;
+  }
+
+  .contact-links {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 4rem;
+  }
+
+  .contact-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.03em;
+    color: var(--text2);
+    border: 1px solid var(--border2);
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: color 0.2s, border-color 0.2s, background 0.2s;
+  }
+
+  .contact-link:hover {
+    color: var(--accent);
+    border-color: rgba(2,132,199,0.25);
+    background: var(--accent-glow);
+  }
+
+  .contact-link svg { width: 15px; height: 15px; opacity: 0.7; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 1.5rem clamp(1.5rem, 5vw, 4rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  footer p {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text3);
+    letter-spacing: 0.05em;
+  }
+
+  footer p a { color: var(--text2); }
+  footer p a:hover { color: var(--accent); }
+
+  /* ─── ANIMATIONS ─── */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 768px) {
+    .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .nav-links { display: none; }
+    .hero-stats { gap: 1.5rem; }
+    footer { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">W<span>.</span>Nafian</div>
+  <ul class="nav-links">
+    <li><a href="#about">about</a></li>
+    <li><a href="#experience">experience</a></li>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#design">design</a></li>
+    <li><a href="#skills">skills</a></li>
+    <li><a href="#contact">contact</a></li>
+  </ul>
+  <a href="https://drive.google.com/file/d/1A63K-WsOHqaXL0MmAKTVXwKMjseN7te5/view?usp=sharing" target="_blank" class="nav-cta">
+    <svg style="width:13px;height:13px;vertical-align:-2px;margin-right:5px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>download cv
+  </a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-tag">available for new opportunities</div>
+    <h1 class="hero-name">Wildan<br /><span class="accent">Nafian</span></h1>
+    <p class="hero-title">Senior Mobile Engineer &amp; Team Lead</p>
+    <p class="hero-desc">
+      <strong>7+ years</strong> building fintech &amp; banking apps for major Indonesian banks.
+      Currently leading a team of <strong>6 mobile engineers</strong> at SPE — shipping
+      native Android (Kotlin) and iOS (Swift) across BNI, Bank DKI, Permata Bank, and more.
+    </p>
+
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num">7<span>+</span></div>
+        <div class="hero-stat-label">years exp.</div>
       </div>
-      <div class="section">
-        <div class="wrapper-2"></div>
-        <span class="text-4">Work...work...work</span
-        ><a href="https://spesolution.com/"><span class="text-5">PT. SPE Solution<br />Senior Android Developer</span
-        ></a><span class="text-6">November 2019 - Present</span>
-        <div class="pic-4"></div>
-        <div class="box-2">
-          <span class="text-7">SPE Solution,</span
-          ><span class="text-8">
-            also known as Solusi Pembayaran Elektronik, is a fintech IT
-            consultant that provides solutions in the banking sector.</span
-          >
-        </div>
-        <a href="https://spesolution.com/"><div class="pic-5"></div></a>
-        <span class="text-9">Responsibilities</span
-        ><span class="text-a"
-          >- Develop and maintain client apps<br />- Perform code review<br />- Perform
-          research on technologies</span
-        ><span class="text-b">Achievements</span
-        ><span class="text-c"
-          >- The most impactful team member in 2023 for contributions to various
-          research and providing knowledge-sharing sessions.<br />- Successfully
-          built a standardized and reusable code base for the team, resulting in
-          a faster development process in several projects.<br />- Improved app’s
-          build time by 35-50% by implementing a modular project structure and
-          optimizing Gradle settings.</span
-        >
-        <div class="img-4"></div>
-        <span class="text-d"
-          >PT. Indoguna Media Teknologi<br />Android Developer</span
-        ><span class="text-e">January 2023 - August 2023</span>
-        <div class="img-5"></div>
-        <div class="pic-6"></div>
-        <div class="box-3">
-          <span class="text-f">Indoguna Media Teknologi</span
-          ><span class="text-10">
-            is a software house that specializes in providing solutions related
-            to website and mobile development, with a focus on the education
-            sector.</span
-          >
-        </div>
-        <span class="text-11">Responsibilities</span
-        ><span class="text-12"
-          >Rebuilding a new Android app based on an existing one.</span
-        >
-        <div class="pic-7"></div>
-        <span class="text-13">Freelance<br />Android Developer</span
-        ><span class="text-14">January 2021 - Present</span>
-        <div class="pic-8"></div>
-        <div class="img-6"></div>
-        <span class="text-15"
-          >Beside working as a professional programmer, I also take on freelance
-          projects to keep myself busy as a human being.</span
-        ><span class="text-16">Responsibilities</span
-        ><span class="text-17"
-          >Develop android app based on clients requests</span
-        >
+      <div>
+        <div class="hero-stat-num">50<span>%</span></div>
+        <div class="hero-stat-label">build time cut</div>
       </div>
-      <div class="box-4">
-        <div class="group"></div>
-        <span class="text-18">Skill...skill...skill</span>
-        <div class="pic-9"></div>
-        <div class="wrapper-3">
-          <span class="text-19"><br/>Language</span
-          ><span class="text-1a"> : Kotlin, Java, </span
-          ><span class="text-1b">a little bit of </span
-          ><span class="text-1c">Swift &nbsp;&nbsp;</span
-          ><span class="text-1d">Dependency injection</span
-          ><span class="text-1e"> : Hilt, Dagger <br /></span
-          ><span class="text-1f"><br/>Reactive Programming</span
-          ><span class="text-20"> : Coroutine, Kotlin Flow &nbsp;&nbsp;&nbsp;</span
-          ><span class="text-21">Design Patterns</span
-          ><span class="text-22"> : MVP, MVVM, Clean Architecture <br /></span
-          ><span class="text-23"><br/>Unit Testing</span
-          ><span class="text-24"> : Junit, Mockk, Mockito, TDD &nbsp;&nbsp;&nbsp;</span
-          ><span class="text-25">Storage</span
-          ><span class="text-26"> : Room, Encrypted Sharedpreference<br /></span
-          ><span class="text-27"><br/>Other</span
-          ><span class="text-28"> : Scrum, Agile, Gitlab CI/CD, Fastlane</span>
-        </div>
+      <div>
+        <div class="hero-stat-num">98<span>%</span></div>
+        <div class="hero-stat-label">sprint delivery</div>
       </div>
-      <div class="group-2">
-        <div class="section-2"></div>
-        <span class="text-29">Project</span>
-        <div class="img-7"></div>
-        <span class="text-2a">Core Virtual Account</span>
-        <div class="pic-a"></div>
-        <span class="text-2b"
-          >- &nbsp;Core VA is a virtual account banking management system-based app.<br />- &nbsp;It
-          is designed to be reusable, with specific frequently used features and
-          customizable based on client requests (banks).</span
-        >
-        <a href="https://play.google.com/store/apps/details?id=co.id.bankdki.dashboardmerchant"><div class="img-8"></div>
-        <span class="text-2c">JakOne Merchant</span>
-        <div class="pic-b"></div>
-        <span class="text-2d"
-          >- &nbsp;Merchant management system for tenants under DKI Jakarta Bank.
-          <br />- &nbsp;This is the first modular project structure in the team’s.<br />- &nbsp;Since
-          it’s modular, this project has become a base project for several
-          projects.<br />- &nbsp;Achieved faster build time by 35-50% by implementing a
-          modular project structure and some tweak on Gradle settings.</span
-        ></a>
-        <a href="https://play.google.com/store/apps/details?id=id.co.bni.yapcustomer"><div class="img-9"></div>
-        <span class="text-2e">BNI 46 yap! Customer</span>
-        <div class="pic-c"></div>
-        <span class="text-2f"
-          >- &nbsp;A notaries app that facilitate PNBP payments. <br />- &nbsp;Maintaining and
-          fixing the app<br />- &nbsp;Reduced memory leaks caused by tight coupling
-          references.<br />- &nbsp;Reduced crash frequency 20% based on firebase
-          crashlytic.<br />- &nbsp;Migrating old android dependencies into
-          androidX</a></span
-        >
-<a href="https://play.google.com/store/apps/details?id=spe.pos.rewash&pli=1"><span class="text-30">Rewash IOT Laundry</span>
-        <div class="img-a"></div>
-        <div class="pic-d"></div>
-        <span class="text-31"
-          >- &nbsp;Cashier app for laundry business, connected to IoT washing machines.
-          <br />- &nbsp;Develop and maintaining app from scratch.<br />- &nbsp;First project
-          that’s used MVVM pattern in the team’s.<br />- &nbsp;Implement Firebase
-          Analytic on every button for marketing purposes.</span
-        ></a>
-        <a href="https://play.google.com/store/apps/details?id=com.app.sister.skansika"><div class="img-b"></div>
-        <span class="text-32">Sister Skansika Siswa</span>
-        <div class="img-c"></div>
-        <span class="text-33"
-          >- &nbsp;In collaborating with friends to develop a product called Student
-          attendance app featuring face recognition technology.<br />- &nbsp;Already
-          serves over 1000 students in a school, and we are projecting 2 more
-          schools to be served.</span
-        ></a>
-        <div class="img-d"></div>
-        <div class="img-e"></div>
-        <span class="text-34">Artajasa Customer and Merchant</span>
-        <div class="img-f"></div>
-        <span class="text-35"
-          >- &nbsp;Continuing the development of legacy project based on Artajasa
-          requirements.<br />- &nbsp;Resolve QR issues and implement some flow change on
-          both app. Reduce app crash frequency caused by unhandled
-          scenario.</span
-        >
+      <div>
+        <div class="hero-stat-num">6</div>
+        <div class="hero-stat-label">engineers led</div>
       </div>
     </div>
-  </body>
+
+    <div class="hero-actions">
+      <a href="#experience" class="btn-primary">view experience</a>
+      <a href="#contact" class="btn-secondary">contact me</a>
+      <div class="hero-socials">
+        <!-- LinkedIn -->
+        <a href="https://linkedin.com/in/wildanafian" target="_blank" class="social-link" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <!-- GitHub -->
+        <a href="https://github.com/Wildanafian" target="_blank" class="social-link" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+        <!-- Medium -->
+        <a href="https://medium.com/@wildfian8" target="_blank" class="social-link" title="Medium">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label">01 / about</div>
+  <h2 class="section-title">Engineer. <em>Leader. Builder.</em></h2>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <p>
+        I'm a <strong>Senior Mobile Engineer</strong> based hybrid in Yogyakarta and Jakarta (mostly remote),
+        with deep roots in fintech and banking. Since 2018, I've shipped apps to
+        production for some of Indonesia's biggest financial institutions.
+      </p>
+      <p>
+        Beyond writing code, I lead and mentor a cross-functional team of 6 Android
+        and iOS engineers at <strong>Solusi Pembayaran Elektronik (SPE)</strong>. I care
+        deeply about engineering culture — establishing standards, reviewing code,
+        and creating environments where developers can do their best work.
+      </p>
+      <p>
+        I'm comfortable wearing multiple hats: from architecting a modular codebase
+        from scratch to managing sprint delivery, researching cross-platform tech like
+        KMM and Flutter, and designing hiring assessments for mobile engineers.
+      </p>
+    </div>
+
+    <div class="about-achievements">
+      <div class="achievement">
+        <div class="achievement-num">35–<span class="col">50%</span></div>
+        <div class="achievement-desc">Build time reduction via modular Gradle</div>
+      </div>
+      <div class="achievement">
+        <div class="achievement-num">80 → <span class="col">98%</span></div>
+        <div class="achievement-desc">Sprint delivery rate on Pedagang Bima</div>
+      </div>
+      <div class="achievement">
+        <div class="achievement-num">16 → <span class="col">88%</span></div>
+        <div class="achievement-desc">Unit test coverage improvement</div>
+      </div>
+      <div class="achievement">
+        <div class="achievement-num"><span class="col">95%</span></div>
+        <div class="achievement-desc">Pull request review coverage</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">02 / experience</div>
+  <h2 class="section-title">Where I've <em>worked.</em></h2>
+
+  <div class="exp-timeline">
+
+    <div class="exp-item">
+      <div class="exp-dot"></div>
+      <div class="exp-meta">
+        <span class="exp-period">Jul 2025 – Present</span>
+        <span class="exp-badge current">current</span>
+      </div>
+      <div class="exp-role">Mobile Engineer Supervisor</div>
+      <div class="exp-company"><a href="https://spesolution.com" target="_blank">Solusi Pembayaran Elektronik (SPE)</a> · Fintech / Banking</div>
+      <ul class="exp-bullets">
+        <li>Lead and supervise <strong>6 mobile engineers</strong> (Android &amp; iOS), managing daily operations, sprint coordination, and individual performance.</li>
+        <li>Established <strong>standard guidelines</strong> for mobile app development on Android and iOS — now implemented across all active projects.</li>
+        <li>Drove team above existing KPIs: <strong>first-ever 'B' grade</strong> performance appraisal achieved in the mobile division.</li>
+        <li>Balance hands-on engineering with people leadership — contributing code while ensuring team health.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item past">
+      <div class="exp-dot"></div>
+      <div class="exp-meta">
+        <span class="exp-period">Jul 2024 – Jul 2025</span>
+      </div>
+      <div class="exp-role">Mobile Engineer (Android &amp; iOS)</div>
+      <div class="exp-company">Solusi Pembayaran Elektronik (SPE)</div>
+      <ul class="exp-bullets">
+        <li>Contributed to both Android (Kotlin) and iOS (Swift) <strong>simultaneously</strong>, reducing cross-platform delivery time.</li>
+        <li>Improved sprint delivery rate from <strong>80% → 98%</strong> by streamlining processes on Pedagang Bima.</li>
+        <li>Designed a <strong>skill-based hiring assessment</strong> to evaluate mobile engineer candidates.</li>
+        <li>Researched <strong>Flutter and KMM</strong> feasibility for future cross-platform development.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item past">
+      <div class="exp-dot"></div>
+      <div class="exp-meta">
+        <span class="exp-period">Nov 2019 – Jul 2024</span>
+      </div>
+      <div class="exp-role">Senior Android Developer</div>
+      <div class="exp-company">Solusi Pembayaran Elektronik (SPE)</div>
+      <ul class="exp-bullets">
+        <li>Built <strong>reusable Core QRIS and Core VA</strong> Android apps — cloned and customized per client with minimal rework.</li>
+        <li>Reduced app build time by <strong>35–50%</strong> through modular project structure and Gradle optimization.</li>
+        <li>Achieved <strong>95% PR review coverage</strong> as primary code reviewer, raising quality across the engineering team.</li>
+        <li>Integrated SonarQube, Detekt, Sentry, and NFC support into engineering tooling.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item past">
+      <div class="exp-dot"></div>
+      <div class="exp-meta">
+        <span class="exp-period">Jan 2023 – 2025</span>
+        <span class="exp-badge">project-based</span>
+      </div>
+      <div class="exp-role">Mobile Engineer</div>
+      <div class="exp-company">Indoguna Media Teknologi · EdTech</div>
+      <ul class="exp-bullets">
+        <li>Built an Android <strong>attendance app</strong> with face recognition for clock-in/out for 1,000+ students.</li>
+        <li>Leading native Android → <strong>Flutter rewrite</strong> to support both Android and iOS.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item past">
+      <div class="exp-dot"></div>
+      <div class="exp-meta">
+        <span class="exp-period">Jan 2018 – May 2018</span>
+        <span class="exp-badge">internship</span>
+      </div>
+      <div class="exp-role">Android Developer Intern</div>
+      <div class="exp-company">BMKG (Meteorology, Climatology &amp; Geophysics Council)</div>
+      <ul class="exp-bullets">
+        <li>Developed a regional weather app for Yogyakarta using official BMKG data feeds.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">03 / projects</div>
+  <h2 class="section-title">Key <em>projects.</em></h2>
+
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="assets/images/dki.png" alt="JakOne Merchant">
+      </div>
+      <div class="project-card-header">
+        <div>
+          <div class="project-name">JakOne Merchant</div>
+          <div class="project-bank">Bank DKI · Android</div>
+        </div>
+        <a href="https://play.google.com/store/apps/details?id=co.id.bankdki.dashboardmerchant" target="_blank" class="project-store-link">Play Store ↗</a>
+      </div>
+      <p class="project-desc">Merchant management system built from scratch to production. First modular architecture in the team — became the base structure adopted across multiple projects.</p>
+      <div class="project-tags">
+        <span class="tag">Kotlin</span><span class="tag">Clean Arch</span><span class="tag">Coroutines</span><span class="tag">MockK</span><span class="tag">Turbine</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="assets/images/kaltimtara.png" alt="DG Merchant">
+      </div>
+      <div class="project-card-header">
+        <div>
+          <div class="project-name">DG Merchant</div>
+          <div class="project-bank">Kaltimtara Bank · iOS</div>
+        </div>
+      </div>
+      <p class="project-desc">Refactored project structure to Clean Architecture, decoupling ViewController/ViewModel. Built reusable UI components and fixed navigation stack memory issues.</p>
+      <div class="project-tags">
+        <span class="tag">Swift</span><span class="tag">Clean Arch</span><span class="tag">SwiftUI</span><span class="tag">RxSwift</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="assets/images/pedagang_bima.png" alt="Pedagang Bima">
+      </div>
+      <div class="project-card-header">
+        <div>
+          <div class="project-name">Pedagang Bima</div>
+          <div class="project-bank">Bank Jateng · Android</div>
+        </div>
+      </div>
+      <p class="project-desc">Drove unit test coverage from 16% → 88% across all layers. Researched and implemented NFC payment communication into a reusable plug-and-play component adopted across projects.</p>
+      <div class="project-tags">
+        <span class="tag">Kotlin</span><span class="tag">NFC</span><span class="tag">Unit Testing</span><span class="tag">MVVM</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="assets/images/rewash.png" alt="Rewash POS">
+      </div>
+      <div class="project-card-header">
+        <div>
+          <div class="project-name">Rewash POS</div>
+          <div class="project-bank">Laundry IoT · Android</div>
+        </div>
+        <a href="https://play.google.com/store/apps/details?id=spe.pos.rewash" target="_blank" class="project-store-link">Play Store ↗</a>
+      </div>
+      <p class="project-desc">Built from scratch — the team's first MVVM implementation using Kotlin. IoT-integrated app connected to washing machine hardware for operational management.</p>
+      <div class="project-tags">
+        <span class="tag">Kotlin</span><span class="tag">MVVM</span><span class="tag">IoT</span><span class="tag">Firebase</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="assets/images/sister.png" alt="Sister Skansika">
+      </div>
+      <div class="project-card-header">
+        <div>
+          <div class="project-name">Sister Skansika</div>
+          <div class="project-bank">EdTech · Android</div>
+        </div>
+        <a href="https://play.google.com/store/apps/details?id=com.app.sister.skansika" target="_blank" class="project-store-link">Play Store ↗</a>
+      </div>
+      <p class="project-desc">Student attendance app with face recognition for clock-in/out. Serving 1,000+ students — scaling to more schools. Maintained with Firebase Crashlytics.</p>
+      <div class="project-tags">
+        <span class="tag">Android</span><span class="tag">Face Recognition</span><span class="tag">Crashlytics</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="assets/images/core_va.png" alt="Core QRIS / Core VA">
+      </div>
+      <div class="project-card-header">
+        <div>
+          <div class="project-name">Core QRIS / Core VA</div>
+          <div class="project-bank">SPE Internal · Android</div>
+        </div>
+      </div>
+      <p class="project-desc">Reusable base Android apps for QRIS payments and virtual account management. Designed to be cloned and white-labeled per bank client with minimal rework.</p>
+      <div class="project-tags">
+        <span class="tag">Kotlin</span><span class="tag">Modular</span><span class="tag">QRIS</span><span class="tag">NFC</span><span class="tag">Sentry</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="assets/images/permata.png" alt="Permata Merchant">
+      </div>
+      <div class="project-card-header">
+        <div>
+          <div class="project-name">Permata Merchant</div>
+          <div class="project-bank">Bank Permata · Android</div>
+        </div>
+        <a href="https://play.google.com/store/apps/details?id=com.permatabank.qram&hl=id&pli=1" target="_blank" class="project-store-link">Play Store ↗</a>
+      </div>
+      <p class="project-desc">Maintaining live production QRIS payment app for Permata Bank. Implemented speakable notifications that automatically read transaction details to users. Fixed critical bugs and added features to improve user experience.</p>
+      <div class="project-tags">
+        <span class="tag">Kotlin</span><span class="tag">MVP</span><span class="tag">Coroutines</span><span class="tag">Text-to-Speech</span><span class="tag">QRIS</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DESIGN -->
+<section id="design">
+  <div class="section-label">04 / design</div>
+  <h2 class="section-title">Design <em>work.</em></h2>
+
+  <div class="design-grid">
+    <div class="design-card">
+      <div class="design-img">
+        <img src="assets/images/aquashop.png" alt="Green Aquashop">
+      </div>
+      <div class="design-card-content">
+      <div class="design-header">
+        <div>
+          <div class="design-title">Green Aquashop</div>
+          <div class="design-type">E-Commerce Design · UI/UX</div>
+        </div>
+      </div>
+      <p class="design-desc">Complete e-commerce design system and product pages for an aquarium supplies platform. Focused on intuitive navigation, product showcase, and seamless checkout flow.</p>
+      <div class="design-tags">
+        <span class="tag">UI Design</span><span class="tag">Figma</span><span class="tag">E-Commerce</span><span class="tag">User Research</span>
+      </div>
+      <a href="https://www.behance.net/gallery/87117099/Green-Aquashop" target="_blank" class="design-link">
+        <svg style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        View on Behance
+      </a>
+      </div>
+    </div>
+
+    <div class="design-card">
+      <div class="design-img">
+        <img src="assets/images/boogie.png" alt="Healthcare Product Store">
+      </div>
+      <div class="design-card-content">
+      <div class="design-header">
+        <div>
+          <div class="design-title">Healthcare Product Store</div>
+          <div class="design-type">E-Commerce Design · Adobe XD</div>
+        </div>
+      </div>
+      <p class="design-desc">Interactive website design for a healthcare product marketplace. Features product browsing, detailed product pages, shopping cart flows, and checkout experience with focus on user trust and accessibility.</p>
+      <div class="design-tags">
+        <span class="tag">Web Design</span><span class="tag">Adobe XD</span><span class="tag">E-Commerce</span><span class="tag">Prototyping</span>
+      </div>
+      <a href="https://xd.adobe.com/view/de0c339b-85d5-49c9-7d90-b09cfc5c477c-a83d/" target="_blank" class="design-link">
+        <svg style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        View Prototype
+      </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label">05 / skills</div>
+  <h2 class="section-title">Technical <em>toolkit.</em></h2>
+
+  <div class="skills-grid">
+    <div class="skill-group">
+      <div class="skill-group-label">Languages</div>
+      <div class="skill-chips">
+        <span class="skill-chip primary">Kotlin</span>
+        <span class="skill-chip primary">Swift</span>
+        <span class="skill-chip">Java</span>
+        <span class="skill-chip">Dart</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Architecture</div>
+      <div class="skill-chips">
+        <span class="skill-chip primary">Clean Architecture</span>
+        <span class="skill-chip primary">MVVM</span>
+        <span class="skill-chip">MVP</span>
+        <span class="skill-chip">Modularization</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Reactive / Async</div>
+      <div class="skill-chips">
+        <span class="skill-chip primary">Coroutines</span>
+        <span class="skill-chip primary">Kotlin Flow</span>
+        <span class="skill-chip">RxSwift</span>
+        <span class="skill-chip">Provider</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Dependency Injection</div>
+      <div class="skill-chips">
+        <span class="skill-chip">Hilt</span>
+        <span class="skill-chip">Dagger</span>
+        <span class="skill-chip">Koin</span>
+        <span class="skill-chip">GetIt</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">UI / Layout</div>
+      <div class="skill-chips">
+        <span class="skill-chip">Jetpack Compose</span>
+        <span class="skill-chip">SwiftUI</span>
+        <span class="skill-chip">XML</span>
+        <span class="skill-chip">Flutter</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Testing</div>
+      <div class="skill-chips">
+        <span class="skill-chip primary">MockK</span>
+        <span class="skill-chip primary">Turbine</span>
+        <span class="skill-chip">JUnit</span>
+        <span class="skill-chip">XCTest</span>
+        <span class="skill-chip">MockWebServer</span>
+        <span class="skill-chip">Kover</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Network</div>
+      <div class="skill-chips">
+        <span class="skill-chip">Retrofit</span>
+        <span class="skill-chip">Moya</span>
+        <span class="skill-chip">Ktor</span>
+        <span class="skill-chip">OkHttp</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Tooling &amp; Other</div>
+      <div class="skill-chips">
+        <span class="skill-chip">SonarQube</span>
+        <span class="skill-chip">Detekt</span>
+        <span class="skill-chip">Sentry</span>
+        <span class="skill-chip">Firebase</span>
+        <span class="skill-chip">Fastlane</span>
+        <span class="skill-chip">Git</span>
+        <span class="skill-chip">Figma</span>
+        <span class="skill-chip">Scrum</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label" style="text-align:center; margin-bottom:1rem;">06 / contact</div>
+  <h2 class="contact-title">Let's build<br />something great.</h2>
+  <p class="contact-sub">Open to senior engineering roles, team lead positions, or consulting opportunities in fintech and mobile.</p>
+
+  <div class="contact-links">
+    <a href="mailto:wildanafian8@gmail.com" class="contact-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      wildanafian8@gmail.com
+    </a>
+    <a href="https://linkedin.com/in/wildanafian" target="_blank" class="contact-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      linkedin.com/in/wildanafian
+    </a>
+    <a href="https://github.com/Wildanafian" target="_blank" class="contact-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+      github.com/Wildanafian
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Wildan Nafian · Yogyakarta, Indonesia</p>
+  <p>Built with care · <a href="https://github.com/Wildanafian" target="_blank">github.com/Wildanafian</a></p>
+</footer>
+
+<script>
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Active nav highlight on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const observer2 = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { threshold: 0.4 });
+  sections.forEach(s => observer2.observe(s));
+
+  // Fade-up on scroll
+  const observer = new IntersectionObserver(
+    (entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+    { threshold: 0.1 }
+  );
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
 </html>

@@ -1,599 +1,716 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Wildan Nafian — Senior Mobile Engineer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wildan Nafian — Senior Mobile Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-container">
-    <div class="nav-logo">W<span>.</span>Nafian</div>
-    <ul class="nav-links">
-      <li><a href="#about">about</a></li>
-      <li><a href="#experience">experience</a></li>
-      <li><a href="#projects">projects</a></li>
-      <li><a href="#design">design</a></li>
-      <li><a href="#skills">skills</a></li>
-      <li><a href="#contact">contact</a></li>
+  <!-- NAV -->
+  <nav>
+    <div class="nav-container">
+      <div class="nav-logo">W<span>.</span>Nafian</div>
+      <ul class="nav-links">
+        <li><a href="#about">about</a></li>
+        <li><a href="#experience">experience</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#design">design</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+      <a href="https://drive.usercontent.google.com/u/0/uc?id=1A63K-WsOHqaXL0MmAKTVXwKMjseN7te5&export=download"
+        target="_blank" class="nav-cta">
+        <svg style="width:12px;height:12px;margin-right:6px;vertical-align:-1px" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>download resume
+      </a>
+      <button class="hamburger" aria-label="Toggle menu" onclick="toggleMobileMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu-overlay" id="mobileOverlay" onclick="toggleMobileMenu()"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li><a href="#about" onclick="toggleMobileMenu()">about</a></li>
+      <li><a href="#experience" onclick="toggleMobileMenu()">experience</a></li>
+      <li><a href="#projects" onclick="toggleMobileMenu()">projects</a></li>
+      <li><a href="#design" onclick="toggleMobileMenu()">design</a></li>
+      <li><a href="#skills" onclick="toggleMobileMenu()">skills</a></li>
+      <li><a href="#contact" onclick="toggleMobileMenu()">contact</a></li>
     </ul>
-    <button class="hamburger" aria-label="Toggle menu" onclick="toggleMobileMenu()">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+    <a href="https://drive.usercontent.google.com/u/0/uc?id=1A63K-WsOHqaXL0MmAKTVXwKMjseN7te5&export=download"
+      target="_blank" class="mobile-nav-cta" onclick="toggleMobileMenu()">
+      <svg style="width:13px;height:13px;vertical-align:-2px;margin-right:5px" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+        <polyline points="7 10 12 15 17 10" />
+        <line x1="12" y1="15" x2="12" y2="3" />
+      </svg>download resume
+    </a>
   </div>
-</nav>
 
-<!-- MOBILE MENU -->
-<div class="mobile-menu-overlay" id="mobileOverlay" onclick="toggleMobileMenu()"></div>
-<div class="mobile-menu" id="mobileMenu">
-  <ul class="mobile-nav-links">
-    <li><a href="#about" onclick="toggleMobileMenu()">about</a></li>
-    <li><a href="#experience" onclick="toggleMobileMenu()">experience</a></li>
-    <li><a href="#projects" onclick="toggleMobileMenu()">projects</a></li>
-    <li><a href="#design" onclick="toggleMobileMenu()">design</a></li>
-    <li><a href="#skills" onclick="toggleMobileMenu()">skills</a></li>
-    <li><a href="#contact" onclick="toggleMobileMenu()">contact</a></li>
-  </ul>
-  <a href="https://drive.usercontent.google.com/u/0/uc?id=1A63K-WsOHqaXL0MmAKTVXwKMjseN7te5&export=download" target="_blank" class="mobile-nav-cta" onclick="toggleMobileMenu()">
-    <svg style="width:13px;height:13px;vertical-align:-2px;margin-right:5px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>download cv
-  </a>
-</div>
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-tag">Available for senior and lead developer roles</div>
+      <h1 class="hero-name">Wildan<br /><span class="accent">Nafian</span></h1>
+      <p class="hero-title">Senior Mobile Engineer &amp; Team Lead</p>
+      <p class="hero-tech-stack"
+        style="font-family: var(--mono); font-size: 13px; color: var(--accent); margin-bottom: 1.5rem;">
+        Kotlin (Android) · Swift (iOS) · Flutter · Clean Architecture · Team Leadership
+      </p>
+      <p class="hero-desc">
+        I build secure, fast mobile apps for Indonesia's largest banks. Right now, I lead a team of 6 engineers at SPE,
+        shipping native Android and iOS apps used by millions of people at BNI, Bank DKI, and Permata Bank.
+      </p>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-grid-bg"></div>
-  <div class="hero-glow"></div>
-  <div class="hero-inner">
-    <div class="hero-tag">Available for senior and lead developer roles</div>
-    <h1 class="hero-name">Wildan<br /><span class="accent">Nafian</span></h1>
-    <p class="hero-title">Senior Mobile Engineer &amp; Team Lead</p>
-    <p class="hero-tech-stack" style="font-family: var(--mono); font-size: 13px; color: var(--accent); margin-bottom: 1.5rem;">
-      Kotlin (Android) · Swift (iOS) · Flutter · Clean Architecture · Team Leadership
-    </p>
-    <p class="hero-desc">
-      I build secure, fast mobile apps for Indonesia's largest banks. Right now, I lead a team of 6 engineers at SPE, shipping native Android and iOS apps used by millions of people at BNI, Bank DKI, and Permata Bank.
-    </p>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">7<span>+</span></div>
+          <div class="hero-stat-label">years exp.</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">50<span>%</span></div>
+          <div class="hero-stat-label">build time cut</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">98<span>%</span></div>
+          <div class="hero-stat-label">sprint delivery</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">6</div>
+          <div class="hero-stat-label">engineers led</div>
+        </div>
+      </div>
 
-    <div class="hero-stats">
-      <div>
-        <div class="hero-stat-num">7<span>+</span></div>
-        <div class="hero-stat-label">years exp.</div>
-      </div>
-      <div>
-        <div class="hero-stat-num">50<span>%</span></div>
-        <div class="hero-stat-label">build time cut</div>
-      </div>
-      <div>
-        <div class="hero-stat-num">98<span>%</span></div>
-        <div class="hero-stat-label">sprint delivery</div>
-      </div>
-      <div>
-        <div class="hero-stat-num">6</div>
-        <div class="hero-stat-label">engineers led</div>
-      </div>
-    </div>
-
-    <div class="hero-actions">
-      <a href="#experience" class="btn-primary">view experience</a>
-      <a href="https://drive.usercontent.google.com/u/0/uc?id=1A63K-WsOHqaXL0MmAKTVXwKMjseN7te5&export=download" target="_blank" class="btn-secondary">download resume (pdf)</a>
-      <div class="hero-socials">
-        <!-- LinkedIn -->
-        <a href="https://linkedin.com/in/wildanafian" target="_blank" class="social-link" title="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-            <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
-          </svg>
+      <div class="hero-actions">
+        <a href="#experience" class="btn-primary">view experience</a>
+        <a href="https://drive.usercontent.google.com/u/0/uc?id=1A63K-WsOHqaXL0MmAKTVXwKMjseN7te5&export=download"
+          target="_blank" class="btn-secondary">
+          <svg style="width:14px;height:14px;margin-right:6px;vertical-align:-2px" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>download resume (pdf)
         </a>
-        <!-- GitHub -->
-        <a href="https://github.com/Wildanafian" target="_blank" class="social-link" title="GitHub">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+        <div class="hero-socials">
+          <!-- LinkedIn -->
+          <a href="https://linkedin.com/in/wildanafian" target="_blank" class="social-link" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <!-- GitHub -->
+          <a href="https://github.com/Wildanafian" target="_blank" class="social-link" title="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+          <!-- Medium -->
+          <a href="https://medium.com/@wildfian8" target="_blank" class="social-link" title="Medium">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">01 / about</div>
+      <h2 class="section-title">Engineer. <em>Leader. Builder.</em></h2>
+
+      <div class="about-grid">
+        <div class="about-text fade-up">
+          <p>
+            I am a <strong>Senior Mobile Engineer &amp; Team Lead</strong> based in Yogyakarta/Jakarta, working mostly
+            remotely. Since 2018, I have built and shipped reliable mobile apps for some of Indonesia’s largest banks
+            and financial companies.
+          </p>
+          <p>
+            Along with writing code, I lead and mentor a team of 6 Android and iOS engineers at Solusi Pembayaran
+            Elektronik (SPE). I love building a strong team culture by setting clean code standards, reviewing code, and
+            helping my team grow.
+          </p>
+          <p>
+            I enjoy balancing technical design, team leadership, and project delivery. Whether I am splitting codebases
+            into reusable modules, designing apps in Figma, improving sprint delivery times, researching new tools like
+            Flutter, or interviewing new hires, I always focus on building stable software that lasts.
+          </p>
+        </div>
+
+        <div class="about-achievements fade-up">
+          <div class="achievement">
+            <div class="achievement-num">35–<span class="col">50%</span></div>
+            <div class="achievement-desc">Build time reduction via modular Gradle</div>
+          </div>
+          <div class="achievement">
+            <div class="achievement-num">80 → <span class="col">98%</span></div>
+            <div class="achievement-desc">Sprint delivery rate on Pedagang Bima</div>
+          </div>
+          <div class="achievement">
+            <div class="achievement-num">16 → <span class="col">88%</span></div>
+            <div class="achievement-desc">Unit test coverage improvement</div>
+          </div>
+          <div class="achievement">
+            <div class="achievement-num"><span class="col">95%</span></div>
+            <div class="achievement-desc">Pull request review coverage</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label">02 / experience</div>
+      <h2 class="section-title">Where I've <em>worked.</em></h2>
+
+      <div class="exp-timeline fade-up">
+
+        <div class="exp-item">
+          <div class="exp-dot"></div>
+          <div class="exp-meta">
+            <span class="exp-period">Jul 2025 – Present</span>
+            <span class="exp-badge current">current</span>
+          </div>
+          <div class="exp-role">Mobile Engineer Supervisor</div>
+          <div class="exp-company"><a href="https://spesolution.com" target="_blank">Solusi Pembayaran Elektronik
+              (SPE)</a> · Fintech / Banking</div>
+          <ul class="exp-bullets">
+            <li>Lead a team of 6 Android and iOS engineers. I handle daily tasks, project timelines, and career growth
+              for the team.</li>
+            <li>Created standard development guidelines for Android and iOS, making work consistent across all bank
+              projects.</li>
+            <li>Helped team members exceed their KPIs, leading to two team members receiving 'B' performance ratings—a
+              first for our mobile division.</li>
+            <li>Balance writing core code with managing the team, ensuring everyone stays healthy, happy, and aligned.
+            </li>
+          </ul>
+        </div>
+
+        <div class="exp-item past">
+          <div class="exp-dot"></div>
+          <div class="exp-meta">
+            <span class="exp-period">Jul 2024 – Jul 2025</span>
+          </div>
+          <div class="exp-role">Mobile Engineer (Android &amp; iOS)</div>
+          <div class="exp-company">Solusi Pembayaran Elektronik (SPE)</div>
+          <ul class="exp-bullets">
+            <li>Supported the iOS team due to resource limits, developing features for both Android and iOS at the same
+              time to speed up releases and keep both apps in sync.</li>
+            <li>Took over the Pedagang Bima project to address delivery issues, successfully raising the sprint delivery
+              rate from 80% to 98%.</li>
+            <li>Created a standard skill test and interview process to evaluate and hire new mobile developers.</li>
+            <li>Researched Kotlin Multiplatform (KMP) and Flutter to help the company choose the best tools for
+              cross-platform apps.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item past">
+          <div class="exp-dot"></div>
+          <div class="exp-meta">
+            <span class="exp-period">Nov 2019 – Jul 2024</span>
+          </div>
+          <div class="exp-role">Senior Android Developer</div>
+          <div class="exp-company">Solusi Pembayaran Elektronik (SPE)</div>
+          <ul class="exp-bullets">
+            <li>Built the core QRIS and Virtual Account payment templates. These are designed to be easily customized
+              and rebranded for new bank clients with very little effort.</li>
+            <li>Cut app build times by 35% to 50% by restructuring the project into a multi-module architecture.</li>
+            <li>Reviewed 95% of code changes (pull requests) to ensure the team followed high quality standards.</li>
+            <li>Added automated tools (like SonarQube, Detekt, and Sentry) and custom NFC features directly into our
+              build process.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item past">
+          <div class="exp-dot"></div>
+          <div class="exp-meta">
+            <span class="exp-period">Jan 2023 – 2025</span>
+            <span class="exp-badge">project-based</span>
+          </div>
+          <div class="exp-role">Mobile Engineer</div>
+          <div class="exp-company">Indoguna Media Teknologi · EdTech</div>
+          <ul class="exp-bullets">
+            <li>Built an Android attendance app with face recognition for over 1,000 students to clock in and out.</li>
+            <li>Leading the rewrite of the app from native Android to Flutter to support both Android and iOS.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item past">
+          <div class="exp-dot"></div>
+          <div class="exp-meta">
+            <span class="exp-period">Jan 2018 – May 2018</span>
+            <span class="exp-badge">internship</span>
+          </div>
+          <div class="exp-role">Android Developer Intern</div>
+          <div class="exp-company">BMKG (Meteorology, Climatology &amp; Geophysics Council)</div>
+          <ul class="exp-bullets">
+            <li>Developed a regional weather app for Yogyakarta using official BMKG data feeds.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label">03 / projects</div>
+      <h2 class="section-title">Key <em>projects.</em></h2>
+
+      <div class="projects-grid fade-up">
+
+        <div class="project-card" data-techs="kotlin clean-arch coroutines mockk turbine">
+          <div class="project-img">
+            <img src="assets/images/dki.png" alt="JakOne Merchant">
+          </div>
+          <div class="project-card-header">
+            <div>
+              <div class="project-name">JakOne Merchant</div>
+              <div class="project-bank">Bank DKI · Android</div>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=co.id.bankdki.dashboardmerchant" target="_blank"
+              class="project-store-link">Play Store ↗</a>
+          </div>
+          <p class="project-desc">A merchant management app built from scratch. This was our team's first modular
+            project and became the template for all our later bank apps.</p>
+          <details class="project-details">
+            <summary>Challenge &amp; Solution</summary>
+            <div class="details-content">
+              <p><strong>Challenge:</strong> Building a merchant system from scratch with all code in one big block
+                (monolith), which made builds slow and hard to expand.</p>
+              <p><strong>Solution:</strong> Split the app into smaller modules using Kotlin, cutting build times by 35%
+                to 50% and setting the standard for all future projects.</p>
+            </div>
+          </details>
+          <div class="project-tags">
+            <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="clean-arch">Clean
+              Arch</span><span class="tag" data-tech="coroutines">Coroutines</span><span class="tag"
+              data-tech="mockk">MockK</span><span class="tag" data-tech="turbine">Turbine</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-techs="swift clean-arch swiftui rxswift">
+          <div class="project-img">
+            <img src="assets/images/kaltimtara.png" alt="DG Merchant">
+          </div>
+          <div class="project-card-header">
+            <div>
+              <div class="project-name">DG Merchant</div>
+              <div class="project-bank">Kaltimtara Bank · iOS</div>
+            </div>
+          </div>
+          <p class="project-desc">Cleaned up the app structure, separating screen views from business logic. Built
+            reusable UI parts and fixed memory issues that caused crashes.</p>
+          <details class="project-details">
+            <summary>Challenge &amp; Solution</summary>
+            <div class="details-content">
+              <p><strong>Challenge:</strong> Took over an app where screen code was mixed with business logic, causing
+                memory leaks (slowdowns/crashes) and frequent bugs.</p>
+              <p><strong>Solution:</strong> Separated the logic using RxSwift, fixed screen transition memory issues,
+                and built reusable UI parts using SwiftUI.</p>
+            </div>
+          </details>
+          <div class="project-tags">
+            <span class="tag" data-tech="swift">Swift</span><span class="tag" data-tech="clean-arch">Clean
+              Arch</span><span class="tag" data-tech="swiftui">SwiftUI</span><span class="tag"
+              data-tech="rxswift">RxSwift</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-techs="kotlin nfc unit-testing mvvm mockk turbine">
+          <div class="project-img">
+            <img src="assets/images/pedagang_bima.png" alt="Pedagang Bima">
+          </div>
+          <div class="project-card-header">
+            <div>
+              <div class="project-name">Pedagang Bima</div>
+              <div class="project-bank">Bank Jateng · Android</div>
+            </div>
+          </div>
+          <p class="project-desc">Raised test coverage from 16% to 88%. Researched and built a reusable NFC payment
+            component that other projects now use.</p>
+          <details class="project-details">
+            <summary>Challenge &amp; Solution</summary>
+            <div class="details-content">
+              <p><strong>Challenge:</strong> The app had very few tests (only 16% coverage), and the NFC payment feature
+                was unstable on some phone models.</p>
+              <p><strong>Solution:</strong> Wrote extensive tests to cover 88% of the app and put the NFC payment logic
+                into a separate, reusable package.</p>
+            </div>
+          </details>
+          <div class="project-tags">
+            <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="nfc">NFC</span><span
+              class="tag" data-tech="unit-testing">Unit Testing</span><span class="tag" data-tech="mvvm">MVVM</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-techs="kotlin mvvm iot firebase">
+          <div class="project-img">
+            <img src="assets/images/rewash.png" alt="Rewash POS">
+          </div>
+          <div class="project-card-header">
+            <div>
+              <div class="project-name">Rewash POS</div>
+              <div class="project-bank">Laundry IoT · Android</div>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=spe.pos.rewash" target="_blank"
+              class="project-store-link">Play Store ↗</a>
+          </div>
+          <p class="project-desc">Built from scratch as our first Kotlin MVVM app. Connected the app directly to washing
+            machine hardware (IoT) to manage laundry operations.</p>
+          <details class="project-details">
+            <summary>Challenge &amp; Solution</summary>
+            <div class="details-content">
+              <p><strong>Challenge:</strong> Learning a new code structure (MVVM) while building stable connections to
+                physical washing machines.</p>
+              <p><strong>Solution:</strong> Shipped the app using Kotlin and Firebase, adding auto-reconnection so the
+                app never loses contact with the washing machines.</p>
+            </div>
+          </details>
+          <div class="project-tags">
+            <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="mvvm">MVVM</span><span
+              class="tag" data-tech="iot">IoT</span><span class="tag" data-tech="firebase">Firebase</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-techs="android face-recognition crashlytics firebase">
+          <div class="project-img">
+            <img src="assets/images/sister.png" alt="Sister Skansika">
+          </div>
+          <div class="project-card-header">
+            <div>
+              <div class="project-name">Sister Skansika</div>
+              <div class="project-bank">EdTech · Android</div>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.app.sister.skansika" target="_blank"
+              class="project-store-link">Play Store ↗</a>
+          </div>
+          <p class="project-desc">A student attendance app with face recognition. Used by over 1,000 students and
+            monitored using Firebase Crashlytics.</p>
+          <details class="project-details">
+            <summary>Challenge &amp; Solution</summary>
+            <div class="details-content">
+              <p><strong>Challenge:</strong> Making face recognition work fast on cheap phones and letting students
+                check in even when the school has no internet.</p>
+              <p><strong>Solution:</strong> Sped up the face-scanning code, saved check-ins on the phone's database
+                offline, and synced them automatically when internet returned.</p>
+            </div>
+          </details>
+          <div class="project-tags">
+            <span class="tag" data-tech="android">Android</span><span class="tag" data-tech="face-recognition">Face
+              Recognition</span><span class="tag" data-tech="crashlytics">Crashlytics</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-techs="kotlin modular qris nfc sentry">
+          <div class="project-img">
+            <img src="assets/images/core_va.png" alt="Core QRIS / Core VA">
+          </div>
+          <div class="project-card-header">
+            <div>
+              <div class="project-name">Core QRIS / Core VA</div>
+              <div class="project-bank">SPE Internal · Android</div>
+            </div>
+          </div>
+          <p class="project-desc">Reusable core Android apps for QRIS and Virtual Account payments. Designed to be
+            easily cloned and customized for different banks with minimal work.</p>
+          <details class="project-details">
+            <summary>Challenge &amp; Solution</summary>
+            <div class="details-content">
+              <p><strong>Challenge:</strong> Building the same payment features from scratch for each bank client was
+                slow and created duplicate code.</p>
+              <p><strong>Solution:</strong> Created a core library package where features can be turned on or off via
+                configuration, cutting setup time for new clients by 70%.</p>
+            </div>
+          </details>
+          <div class="project-tags">
+            <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="modular">Modular</span><span
+              class="tag" data-tech="qris">QRIS</span><span class="tag" data-tech="nfc">NFC</span><span class="tag"
+              data-tech="sentry">Sentry</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-techs="kotlin mvp coroutines text-to-speech qris">
+          <div class="project-img">
+            <img src="assets/images/permata.png" alt="Permata Merchant">
+          </div>
+          <div class="project-card-header">
+            <div>
+              <div class="project-name">Permata Merchant</div>
+              <div class="project-bank">Bank Permata · Android</div>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.permatabank.qram&hl=id&pli=1" target="_blank"
+              class="project-store-link">Play Store ↗</a>
+          </div>
+          <p class="project-desc">Maintain Permata Bank's active QRIS payment app. Added a text-to-speech feature that
+            reads payment details aloud to merchants. Fixed critical bugs and added features.</p>
+          <details class="project-details">
+            <summary>Challenge &amp; Solution</summary>
+            <div class="details-content">
+              <p><strong>Challenge:</strong> Transactions failing when the internet was weak, and merchants needing a
+                way to confirm payments without looking at the screen.</p>
+              <p><strong>Solution:</strong> Fixed the network payment bugs and added a Text-to-Speech voice that reads
+                payment amounts aloud.</p>
+            </div>
+          </details>
+          <div class="project-tags">
+            <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="mvp">MVP</span><span
+              class="tag" data-tech="coroutines">Coroutines</span><span class="tag"
+              data-tech="text-to-speech">Text-to-Speech</span><span class="tag" data-tech="qris">QRIS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DESIGN -->
+  <section id="design">
+    <div class="container">
+      <div class="section-label">04 / design</div>
+      <h2 class="section-title">Design <em>work.</em></h2>
+
+      <div class="design-grid fade-up">
+        <div class="design-card">
+          <div class="design-img">
+            <img src="assets/images/aquashop.png" alt="Green Aquashop">
+          </div>
+          <div class="design-card-content">
+            <div class="design-header">
+              <div>
+                <div class="design-title">Green Aquashop</div>
+                <div class="design-type">E-Commerce Design · UI/UX</div>
+              </div>
+            </div>
+            <p class="design-desc">Complete e-commerce design system and product pages for an aquarium supplies
+              platform. Focused on intuitive navigation, product showcase, and seamless checkout flow.</p>
+            <div class="design-tags">
+              <span class="tag">UI Design</span><span class="tag">Figma</span><span class="tag">E-Commerce</span><span
+                class="tag">User Research</span>
+            </div>
+            <a href="https://www.behance.net/gallery/87117099/Green-Aquashop" target="_blank" class="design-link">
+              <svg style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+              View on Behance
+            </a>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img">
+            <img src="assets/images/boogie.png" alt="Healthcare Product Store">
+          </div>
+          <div class="design-card-content">
+            <div class="design-header">
+              <div>
+                <div class="design-title">Healthcare Product Store</div>
+                <div class="design-type">E-Commerce Design · Adobe XD</div>
+              </div>
+            </div>
+            <p class="design-desc">Interactive website design for a healthcare product marketplace. Features product
+              browsing, detailed product pages, shopping cart flows, and checkout experience with focus on user trust
+              and accessibility.</p>
+            <div class="design-tags">
+              <span class="tag">Web Design</span><span class="tag">Adobe XD</span><span
+                class="tag">E-Commerce</span><span class="tag">Prototyping</span>
+            </div>
+            <a href="https://xd.adobe.com/view/de0c339b-85d5-49c9-7d90-b09cfc5c477c-a83d/" target="_blank"
+              class="design-link">
+              <svg style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+              View Prototype
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label">05 / skills</div>
+      <h2 class="section-title">Technical <em>toolkit.</em></h2>
+
+      <div class="skills-grid fade-up">
+        <div class="skill-group">
+          <div class="skill-group-label">Languages</div>
+          <div class="skill-chips">
+            <span class="skill-chip primary" data-tech="kotlin">Kotlin</span>
+            <span class="skill-chip primary" data-tech="swift">Swift</span>
+            <span class="skill-chip" data-tech="java">Java</span>
+            <span class="skill-chip" data-tech="dart">Dart</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Architecture</div>
+          <div class="skill-chips">
+            <span class="skill-chip primary" data-tech="clean-arch">Clean Architecture</span>
+            <span class="skill-chip primary" data-tech="mvvm">MVVM</span>
+            <span class="skill-chip" data-tech="mvp">MVP</span>
+            <span class="skill-chip" data-tech="modular">Modularization</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Reactive / Async</div>
+          <div class="skill-chips">
+            <span class="skill-chip primary" data-tech="coroutines">Coroutines</span>
+            <span class="skill-chip primary" data-tech="kotlin-flow">Kotlin Flow</span>
+            <span class="skill-chip" data-tech="rxswift">RxSwift</span>
+            <span class="skill-chip" data-tech="provider">Provider</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Dependency Injection</div>
+          <div class="skill-chips">
+            <span class="skill-chip" data-tech="hilt">Hilt</span>
+            <span class="skill-chip" data-tech="dagger">Dagger</span>
+            <span class="skill-chip" data-tech="koin">Koin</span>
+            <span class="skill-chip" data-tech="getit">GetIt</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">UI / Layout</div>
+          <div class="skill-chips">
+            <span class="skill-chip" data-tech="jetpack-compose">Jetpack Compose</span>
+            <span class="skill-chip" data-tech="swiftui">SwiftUI</span>
+            <span class="skill-chip" data-tech="xml">XML</span>
+            <span class="skill-chip" data-tech="flutter">Flutter</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Testing</div>
+          <div class="skill-chips">
+            <span class="skill-chip primary" data-tech="mockk">MockK</span>
+            <span class="skill-chip primary" data-tech="turbine">Turbine</span>
+            <span class="skill-chip" data-tech="junit">JUnit</span>
+            <span class="skill-chip" data-tech="xctest">XCTest</span>
+            <span class="skill-chip" data-tech="mockwebserver">MockWebServer</span>
+            <span class="skill-chip" data-tech="kover">Kover</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Network</div>
+          <div class="skill-chips">
+            <span class="skill-chip" data-tech="retrofit">Retrofit</span>
+            <span class="skill-chip" data-tech="moya">Moya</span>
+            <span class="skill-chip" data-tech="ktor">Ktor</span>
+            <span class="skill-chip" data-tech="okhttp">OkHttp</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Tooling &amp; Other</div>
+          <div class="skill-chips">
+            <span class="skill-chip" data-tech="sonarqube">SonarQube</span>
+            <span class="skill-chip" data-tech="detekt">Detekt</span>
+            <span class="skill-chip" data-tech="sentry">Sentry</span>
+            <span class="skill-chip" data-tech="firebase">Firebase</span>
+            <span class="skill-chip" data-tech="fastlane">Fastlane</span>
+            <span class="skill-chip" data-tech="git">Git</span>
+            <span class="skill-chip" data-tech="figma">Figma</span>
+            <span class="skill-chip" data-tech="scrum">Scrum</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label" style="text-align:center; margin-bottom:1rem;">06 / contact</div>
+      <h2 class="contact-title fade-up">Let's build<br />something great.</h2>
+      <p class="contact-sub fade-up">Open to senior engineering roles, team lead positions, or consulting opportunities
+        in fintech and mobile.</p>
+
+      <div class="contact-links fade-up">
+        <a href="mailto:wildanafian8@gmail.com" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
           </svg>
+          wildanafian8@gmail.com
         </a>
-        <!-- Medium -->
-        <a href="https://medium.com/@wildfian8" target="_blank" class="social-link" title="Medium">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+        <a href="https://linkedin.com/in/wildanafian" target="_blank" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
           </svg>
+          linkedin.com/in/wildanafian
+        </a>
+        <a href="https://github.com/Wildanafian" target="_blank" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+          github.com/Wildanafian
         </a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="container">
-    <div class="section-label">01 / about</div>
-    <h2 class="section-title">Engineer. <em>Leader. Builder.</em></h2>
-
-    <div class="about-grid">
-      <div class="about-text fade-up">
-        <p>
-          I am a <strong>Senior Mobile Engineer &amp; Team Lead</strong> based in Yogyakarta/Jakarta, working mostly remotely. Since 2018, I have built and shipped reliable mobile apps for some of Indonesia’s largest banks and financial companies.
-        </p>
-        <p>
-          Along with writing code, I lead and mentor a team of 6 Android and iOS engineers at Solusi Pembayaran Elektronik (SPE). I love building a strong team culture by setting clean code standards, reviewing code, and helping my team grow.
-        </p>
-        <p>
-          I enjoy balancing technical design, team leadership, and project delivery. Whether I am splitting codebases into reusable modules, designing apps in Figma, improving sprint delivery times, researching new tools like Flutter, or interviewing new hires, I always focus on building stable software that lasts.
-        </p>
-      </div>
-
-      <div class="about-achievements fade-up">
-        <div class="achievement">
-          <div class="achievement-num">35–<span class="col">50%</span></div>
-          <div class="achievement-desc">Build time reduction via modular Gradle</div>
-        </div>
-        <div class="achievement">
-          <div class="achievement-num">80 → <span class="col">98%</span></div>
-          <div class="achievement-desc">Sprint delivery rate on Pedagang Bima</div>
-        </div>
-        <div class="achievement">
-          <div class="achievement-num">16 → <span class="col">88%</span></div>
-          <div class="achievement-desc">Unit test coverage improvement</div>
-        </div>
-        <div class="achievement">
-          <div class="achievement-num"><span class="col">95%</span></div>
-          <div class="achievement-desc">Pull request review coverage</div>
-        </div>
-      </div>
+  <footer>
+    <div class="footer-container">
+      <p>© 2025 Wildan Nafian · Yogyakarta, Indonesia</p>
+      <p>Built with care · <a href="https://github.com/Wildanafian" target="_blank">github.com/Wildanafian</a></p>
     </div>
-  </div>
-</section>
+  </footer>
 
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="container">
-    <div class="section-label">02 / experience</div>
-    <h2 class="section-title">Where I've <em>worked.</em></h2>
-
-    <div class="exp-timeline fade-up">
-
-      <div class="exp-item">
-        <div class="exp-dot"></div>
-        <div class="exp-meta">
-          <span class="exp-period">Jul 2025 – Present</span>
-          <span class="exp-badge current">current</span>
-        </div>
-        <div class="exp-role">Mobile Engineer Supervisor</div>
-        <div class="exp-company"><a href="https://spesolution.com" target="_blank">Solusi Pembayaran Elektronik (SPE)</a> · Fintech / Banking</div>
-        <ul class="exp-bullets">
-          <li>Lead a team of 6 Android and iOS engineers. I handle daily tasks, project timelines, and career growth for the team.</li>
-          <li>Created standard development guidelines for Android and iOS, making work consistent across all bank projects.</li>
-          <li>Helped team members exceed their KPIs, leading to two team members receiving 'B' performance ratings—a first for our mobile division.</li>
-          <li>Balance writing core code with managing the team, ensuring everyone stays healthy, happy, and aligned.</li>
-        </ul>
-      </div>
-
-      <div class="exp-item past">
-        <div class="exp-dot"></div>
-        <div class="exp-meta">
-          <span class="exp-period">Jul 2024 – Jul 2025</span>
-        </div>
-        <div class="exp-role">Mobile Engineer (Android &amp; iOS)</div>
-        <div class="exp-company">Solusi Pembayaran Elektronik (SPE)</div>
-        <ul class="exp-bullets">
-          <li>Supported the iOS team due to resource limits, developing features for both Android and iOS at the same time to speed up releases and keep both apps in sync.</li>
-          <li>Took over the Pedagang Bima project to address delivery issues, successfully raising the sprint delivery rate from 80% to 98%.</li>
-          <li>Created a standard skill test and interview process to evaluate and hire new mobile developers.</li>
-          <li>Researched Kotlin Multiplatform (KMP) and Flutter to help the company choose the best tools for cross-platform apps.</li>
-        </ul>
-      </div>
-
-      <div class="exp-item past">
-        <div class="exp-dot"></div>
-        <div class="exp-meta">
-          <span class="exp-period">Nov 2019 – Jul 2024</span>
-        </div>
-        <div class="exp-role">Senior Android Developer</div>
-        <div class="exp-company">Solusi Pembayaran Elektronik (SPE)</div>
-        <ul class="exp-bullets">
-          <li>Built the core QRIS and Virtual Account payment templates. These are designed to be easily customized and rebranded for new bank clients with very little effort.</li>
-          <li>Cut app build times by 35% to 50% by restructuring the project into a multi-module architecture.</li>
-          <li>Reviewed 95% of code changes (pull requests) to ensure the team followed high quality standards.</li>
-          <li>Added automated tools (like SonarQube, Detekt, and Sentry) and custom NFC features directly into our build process.</li>
-        </ul>
-      </div>
-
-      <div class="exp-item past">
-        <div class="exp-dot"></div>
-        <div class="exp-meta">
-          <span class="exp-period">Jan 2023 – 2025</span>
-          <span class="exp-badge">project-based</span>
-        </div>
-        <div class="exp-role">Mobile Engineer</div>
-        <div class="exp-company">Indoguna Media Teknologi · EdTech</div>
-        <ul class="exp-bullets">
-          <li>Built an Android attendance app with face recognition for over 1,000 students to clock in and out.</li>
-          <li>Leading the rewrite of the app from native Android to Flutter to support both Android and iOS.</li>
-        </ul>
-      </div>
-
-      <div class="exp-item past">
-        <div class="exp-dot"></div>
-        <div class="exp-meta">
-          <span class="exp-period">Jan 2018 – May 2018</span>
-          <span class="exp-badge">internship</span>
-        </div>
-        <div class="exp-role">Android Developer Intern</div>
-        <div class="exp-company">BMKG (Meteorology, Climatology &amp; Geophysics Council)</div>
-        <ul class="exp-bullets">
-          <li>Developed a regional weather app for Yogyakarta using official BMKG data feeds.</li>
-        </ul>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="container">
-    <div class="section-label">03 / projects</div>
-    <h2 class="section-title">Key <em>projects.</em></h2>
-
-    <div class="projects-grid fade-up">
-
-    <div class="project-card" data-techs="kotlin clean-arch coroutines mockk turbine">
-      <div class="project-img">
-        <img src="assets/images/dki.png" alt="JakOne Merchant">
-      </div>
-      <div class="project-card-header">
-        <div>
-          <div class="project-name">JakOne Merchant</div>
-          <div class="project-bank">Bank DKI · Android</div>
-        </div>
-        <a href="https://play.google.com/store/apps/details?id=co.id.bankdki.dashboardmerchant" target="_blank" class="project-store-link">Play Store ↗</a>
-      </div>
-      <p class="project-desc">A merchant management app built from scratch. This was our team's first modular project and became the template for all our later bank apps.</p>
-      <details class="project-details">
-        <summary>Challenge &amp; Solution</summary>
-        <div class="details-content">
-          <p><strong>Challenge:</strong> Building a merchant system from scratch with all code in one big block (monolith), which made builds slow and hard to expand.</p>
-          <p><strong>Solution:</strong> Split the app into smaller modules using Kotlin, cutting build times by 35% to 50% and setting the standard for all future projects.</p>
-        </div>
-      </details>
-      <div class="project-tags">
-        <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="clean-arch">Clean Arch</span><span class="tag" data-tech="coroutines">Coroutines</span><span class="tag" data-tech="mockk">MockK</span><span class="tag" data-tech="turbine">Turbine</span>
-      </div>
-    </div>
-
-    <div class="project-card" data-techs="swift clean-arch swiftui rxswift">
-      <div class="project-img">
-        <img src="assets/images/kaltimtara.png" alt="DG Merchant">
-      </div>
-      <div class="project-card-header">
-        <div>
-          <div class="project-name">DG Merchant</div>
-          <div class="project-bank">Kaltimtara Bank · iOS</div>
-        </div>
-      </div>
-      <p class="project-desc">Cleaned up the app structure, separating screen views from business logic. Built reusable UI parts and fixed memory issues that caused crashes.</p>
-      <details class="project-details">
-        <summary>Challenge &amp; Solution</summary>
-        <div class="details-content">
-          <p><strong>Challenge:</strong> Took over an app where screen code was mixed with business logic, causing memory leaks (slowdowns/crashes) and frequent bugs.</p>
-          <p><strong>Solution:</strong> Separated the logic using RxSwift, fixed screen transition memory issues, and built reusable UI parts using SwiftUI.</p>
-        </div>
-      </details>
-      <div class="project-tags">
-        <span class="tag" data-tech="swift">Swift</span><span class="tag" data-tech="clean-arch">Clean Arch</span><span class="tag" data-tech="swiftui">SwiftUI</span><span class="tag" data-tech="rxswift">RxSwift</span>
-      </div>
-    </div>
-
-    <div class="project-card" data-techs="kotlin nfc unit-testing mvvm mockk turbine">
-      <div class="project-img">
-        <img src="assets/images/pedagang_bima.png" alt="Pedagang Bima">
-      </div>
-      <div class="project-card-header">
-        <div>
-          <div class="project-name">Pedagang Bima</div>
-          <div class="project-bank">Bank Jateng · Android</div>
-        </div>
-      </div>
-      <p class="project-desc">Raised test coverage from 16% to 88%. Researched and built a reusable NFC payment component that other projects now use.</p>
-      <details class="project-details">
-        <summary>Challenge &amp; Solution</summary>
-        <div class="details-content">
-          <p><strong>Challenge:</strong> The app had very few tests (only 16% coverage), and the NFC payment feature was unstable on some phone models.</p>
-          <p><strong>Solution:</strong> Wrote extensive tests to cover 88% of the app and put the NFC payment logic into a separate, reusable package.</p>
-        </div>
-      </details>
-      <div class="project-tags">
-        <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="nfc">NFC</span><span class="tag" data-tech="unit-testing">Unit Testing</span><span class="tag" data-tech="mvvm">MVVM</span>
-      </div>
-    </div>
-
-    <div class="project-card" data-techs="kotlin mvvm iot firebase">
-      <div class="project-img">
-        <img src="assets/images/rewash.png" alt="Rewash POS">
-      </div>
-      <div class="project-card-header">
-        <div>
-          <div class="project-name">Rewash POS</div>
-          <div class="project-bank">Laundry IoT · Android</div>
-        </div>
-        <a href="https://play.google.com/store/apps/details?id=spe.pos.rewash" target="_blank" class="project-store-link">Play Store ↗</a>
-      </div>
-      <p class="project-desc">Built from scratch as our first Kotlin MVVM app. Connected the app directly to washing machine hardware (IoT) to manage laundry operations.</p>
-      <details class="project-details">
-        <summary>Challenge &amp; Solution</summary>
-        <div class="details-content">
-          <p><strong>Challenge:</strong> Learning a new code structure (MVVM) while building stable connections to physical washing machines.</p>
-          <p><strong>Solution:</strong> Shipped the app using Kotlin and Firebase, adding auto-reconnection so the app never loses contact with the washing machines.</p>
-        </div>
-      </details>
-      <div class="project-tags">
-        <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="mvvm">MVVM</span><span class="tag" data-tech="iot">IoT</span><span class="tag" data-tech="firebase">Firebase</span>
-      </div>
-    </div>
-
-    <div class="project-card" data-techs="android face-recognition crashlytics firebase">
-      <div class="project-img">
-        <img src="assets/images/sister.png" alt="Sister Skansika">
-      </div>
-      <div class="project-card-header">
-        <div>
-          <div class="project-name">Sister Skansika</div>
-          <div class="project-bank">EdTech · Android</div>
-        </div>
-        <a href="https://play.google.com/store/apps/details?id=com.app.sister.skansika" target="_blank" class="project-store-link">Play Store ↗</a>
-      </div>
-      <p class="project-desc">A student attendance app with face recognition. Used by over 1,000 students and monitored using Firebase Crashlytics.</p>
-      <details class="project-details">
-        <summary>Challenge &amp; Solution</summary>
-        <div class="details-content">
-          <p><strong>Challenge:</strong> Making face recognition work fast on cheap phones and letting students check in even when the school has no internet.</p>
-          <p><strong>Solution:</strong> Sped up the face-scanning code, saved check-ins on the phone's database offline, and synced them automatically when internet returned.</p>
-        </div>
-      </details>
-      <div class="project-tags">
-        <span class="tag" data-tech="android">Android</span><span class="tag" data-tech="face-recognition">Face Recognition</span><span class="tag" data-tech="crashlytics">Crashlytics</span>
-      </div>
-    </div>
-
-    <div class="project-card" data-techs="kotlin modular qris nfc sentry">
-      <div class="project-img">
-        <img src="assets/images/core_va.png" alt="Core QRIS / Core VA">
-      </div>
-      <div class="project-card-header">
-        <div>
-          <div class="project-name">Core QRIS / Core VA</div>
-          <div class="project-bank">SPE Internal · Android</div>
-        </div>
-      </div>
-      <p class="project-desc">Reusable core Android apps for QRIS and Virtual Account payments. Designed to be easily cloned and customized for different banks with minimal work.</p>
-      <details class="project-details">
-        <summary>Challenge &amp; Solution</summary>
-        <div class="details-content">
-          <p><strong>Challenge:</strong> Building the same payment features from scratch for each bank client was slow and created duplicate code.</p>
-          <p><strong>Solution:</strong> Created a core library package where features can be turned on or off via configuration, cutting setup time for new clients by 70%.</p>
-        </div>
-      </details>
-      <div class="project-tags">
-        <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="modular">Modular</span><span class="tag" data-tech="qris">QRIS</span><span class="tag" data-tech="nfc">NFC</span><span class="tag" data-tech="sentry">Sentry</span>
-      </div>
-    </div>
-
-    <div class="project-card" data-techs="kotlin mvp coroutines text-to-speech qris">
-      <div class="project-img">
-        <img src="assets/images/permata.png" alt="Permata Merchant">
-      </div>
-      <div class="project-card-header">
-        <div>
-          <div class="project-name">Permata Merchant</div>
-          <div class="project-bank">Bank Permata · Android</div>
-        </div>
-        <a href="https://play.google.com/store/apps/details?id=com.permatabank.qram&hl=id&pli=1" target="_blank" class="project-store-link">Play Store ↗</a>
-      </div>
-      <p class="project-desc">Maintain Permata Bank's active QRIS payment app. Added a text-to-speech feature that reads payment details aloud to merchants. Fixed critical bugs and added features.</p>
-      <details class="project-details">
-        <summary>Challenge &amp; Solution</summary>
-        <div class="details-content">
-          <p><strong>Challenge:</strong> Transactions failing when the internet was weak, and merchants needing a way to confirm payments without looking at the screen.</p>
-          <p><strong>Solution:</strong> Fixed the network payment bugs and added a Text-to-Speech voice that reads payment amounts aloud.</p>
-        </div>
-      </details>
-      <div class="project-tags">
-        <span class="tag" data-tech="kotlin">Kotlin</span><span class="tag" data-tech="mvp">MVP</span><span class="tag" data-tech="coroutines">Coroutines</span><span class="tag" data-tech="text-to-speech">Text-to-Speech</span><span class="tag" data-tech="qris">QRIS</span>
-      </div>
-    </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- DESIGN -->
-<section id="design">
-  <div class="container">
-    <div class="section-label">04 / design</div>
-    <h2 class="section-title">Design <em>work.</em></h2>
-
-    <div class="design-grid fade-up">
-    <div class="design-card">
-      <div class="design-img">
-        <img src="assets/images/aquashop.png" alt="Green Aquashop">
-      </div>
-      <div class="design-card-content">
-      <div class="design-header">
-        <div>
-          <div class="design-title">Green Aquashop</div>
-          <div class="design-type">E-Commerce Design · UI/UX</div>
-        </div>
-      </div>
-      <p class="design-desc">Complete e-commerce design system and product pages for an aquarium supplies platform. Focused on intuitive navigation, product showcase, and seamless checkout flow.</p>
-      <div class="design-tags">
-        <span class="tag">UI Design</span><span class="tag">Figma</span><span class="tag">E-Commerce</span><span class="tag">User Research</span>
-      </div>
-      <a href="https://www.behance.net/gallery/87117099/Green-Aquashop" target="_blank" class="design-link">
-        <svg style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        View on Behance
-      </a>
-      </div>
-    </div>
-
-    <div class="design-card">
-      <div class="design-img">
-        <img src="assets/images/boogie.png" alt="Healthcare Product Store">
-      </div>
-      <div class="design-card-content">
-      <div class="design-header">
-        <div>
-          <div class="design-title">Healthcare Product Store</div>
-          <div class="design-type">E-Commerce Design · Adobe XD</div>
-        </div>
-      </div>
-      <p class="design-desc">Interactive website design for a healthcare product marketplace. Features product browsing, detailed product pages, shopping cart flows, and checkout experience with focus on user trust and accessibility.</p>
-      <div class="design-tags">
-        <span class="tag">Web Design</span><span class="tag">Adobe XD</span><span class="tag">E-Commerce</span><span class="tag">Prototyping</span>
-      </div>
-      <a href="https://xd.adobe.com/view/de0c339b-85d5-49c9-7d90-b09cfc5c477c-a83d/" target="_blank" class="design-link">
-        <svg style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        View Prototype
-      </a>
-      </div>
-    </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="container">
-    <div class="section-label">05 / skills</div>
-    <h2 class="section-title">Technical <em>toolkit.</em></h2>
-
-    <div class="skills-grid fade-up">
-    <div class="skill-group">
-      <div class="skill-group-label">Languages</div>
-      <div class="skill-chips">
-        <span class="skill-chip primary" data-tech="kotlin">Kotlin</span>
-        <span class="skill-chip primary" data-tech="swift">Swift</span>
-        <span class="skill-chip" data-tech="java">Java</span>
-        <span class="skill-chip" data-tech="dart">Dart</span>
-      </div>
-    </div>
-
-    <div class="skill-group">
-      <div class="skill-group-label">Architecture</div>
-      <div class="skill-chips">
-        <span class="skill-chip primary" data-tech="clean-arch">Clean Architecture</span>
-        <span class="skill-chip primary" data-tech="mvvm">MVVM</span>
-        <span class="skill-chip" data-tech="mvp">MVP</span>
-        <span class="skill-chip" data-tech="modular">Modularization</span>
-      </div>
-    </div>
-
-    <div class="skill-group">
-      <div class="skill-group-label">Reactive / Async</div>
-      <div class="skill-chips">
-        <span class="skill-chip primary" data-tech="coroutines">Coroutines</span>
-        <span class="skill-chip primary" data-tech="kotlin-flow">Kotlin Flow</span>
-        <span class="skill-chip" data-tech="rxswift">RxSwift</span>
-        <span class="skill-chip" data-tech="provider">Provider</span>
-      </div>
-    </div>
-
-    <div class="skill-group">
-      <div class="skill-group-label">Dependency Injection</div>
-      <div class="skill-chips">
-        <span class="skill-chip" data-tech="hilt">Hilt</span>
-        <span class="skill-chip" data-tech="dagger">Dagger</span>
-        <span class="skill-chip" data-tech="koin">Koin</span>
-        <span class="skill-chip" data-tech="getit">GetIt</span>
-      </div>
-    </div>
-
-    <div class="skill-group">
-      <div class="skill-group-label">UI / Layout</div>
-      <div class="skill-chips">
-        <span class="skill-chip" data-tech="jetpack-compose">Jetpack Compose</span>
-        <span class="skill-chip" data-tech="swiftui">SwiftUI</span>
-        <span class="skill-chip" data-tech="xml">XML</span>
-        <span class="skill-chip" data-tech="flutter">Flutter</span>
-      </div>
-    </div>
-
-    <div class="skill-group">
-      <div class="skill-group-label">Testing</div>
-      <div class="skill-chips">
-        <span class="skill-chip primary" data-tech="mockk">MockK</span>
-        <span class="skill-chip primary" data-tech="turbine">Turbine</span>
-        <span class="skill-chip" data-tech="junit">JUnit</span>
-        <span class="skill-chip" data-tech="xctest">XCTest</span>
-        <span class="skill-chip" data-tech="mockwebserver">MockWebServer</span>
-        <span class="skill-chip" data-tech="kover">Kover</span>
-      </div>
-    </div>
-
-    <div class="skill-group">
-      <div class="skill-group-label">Network</div>
-      <div class="skill-chips">
-        <span class="skill-chip" data-tech="retrofit">Retrofit</span>
-        <span class="skill-chip" data-tech="moya">Moya</span>
-        <span class="skill-chip" data-tech="ktor">Ktor</span>
-        <span class="skill-chip" data-tech="okhttp">OkHttp</span>
-      </div>
-    </div>
-
-    <div class="skill-group">
-      <div class="skill-group-label">Tooling &amp; Other</div>
-      <div class="skill-chips">
-        <span class="skill-chip" data-tech="sonarqube">SonarQube</span>
-        <span class="skill-chip" data-tech="detekt">Detekt</span>
-        <span class="skill-chip" data-tech="sentry">Sentry</span>
-        <span class="skill-chip" data-tech="firebase">Firebase</span>
-        <span class="skill-chip" data-tech="fastlane">Fastlane</span>
-        <span class="skill-chip" data-tech="git">Git</span>
-        <span class="skill-chip" data-tech="figma">Figma</span>
-        <span class="skill-chip" data-tech="scrum">Scrum</span>
-      </div>
-    </div>
-  </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="container">
-    <div class="section-label" style="text-align:center; margin-bottom:1rem;">06 / contact</div>
-    <h2 class="contact-title fade-up">Let's build<br />something great.</h2>
-    <p class="contact-sub fade-up">Open to senior engineering roles, team lead positions, or consulting opportunities in fintech and mobile.</p>
-
-    <div class="contact-links fade-up">
-      <a href="mailto:wildanafian8@gmail.com" class="contact-link">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        wildanafian8@gmail.com
-      </a>
-      <a href="https://linkedin.com/in/wildanafian" target="_blank" class="contact-link">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-        linkedin.com/in/wildanafian
-      </a>
-      <a href="https://github.com/Wildanafian" target="_blank" class="contact-link">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-        github.com/Wildanafian
-      </a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="footer-container">
-    <p>© 2025 Wildan Nafian · Yogyakarta, Indonesia</p>
-    <p>Built with care · <a href="https://github.com/Wildanafian" target="_blank">github.com/Wildanafian</a></p>
-  </div>
-</footer>
-
-<script src="script.js" defer></script>
+  <script src="script.js" defer></script>
 
 </body>
+
 </html>

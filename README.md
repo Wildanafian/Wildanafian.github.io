@@ -1,27 +1,27 @@
-# Wildan Nafian — Portfolio & Profile
+# Hi there, I'm Wildan Nafian! 👋
 
-A modern, professional portfolio website showcasing my experience as a **Senior Mobile Engineer**. Built with clean, semantic HTML and a carefully crafted design system.
+I'm a **Senior Mobile Engineer & Team Lead** based in Yogyakarta/Jakarta, Indonesia. I specialize in building secure, high-performance mobile apps for some of Indonesia's largest financial institutions. 
 
-## 📋 About
-
-This is a personal profile and portfolio page hosted on GitHub Pages. It serves as a central hub to learn about my background, experience, and work in mobile engineering.
+Since my expertise is in native mobile apps rather than front-end web design, I built and refined this portfolio website with the help of **AI coding assistants** to create a clean, responsive presentation of my journey, key projects, and technical skills.
 
 **Live Site:** [wildanafian.github.io](https://wildanafian.github.io/)
 
-## 📁 Project Structure
+---
 
-- `index.html` — Main portfolio page with custom styling and design system
-- `assets/doc/` — Supporting documentation including CV/Resume (PDF)
-- `assets/images/` — Images and media assets
+## ✨ About this Portfolio
 
-## 🎨 Design
+Since I wanted the site to load instantly and remain clean, it is built entirely using lightweight front-end technologies without heavy frameworks:
 
-The site features a modern, responsive design with:
-- Custom color palette and typography system
-- Smooth scrolling and interactive navigation
-- Mobile-optimized layout
-- Professional styling using CSS custom properties
+- **Structure & Styling:** Semantic HTML5 & Vanilla CSS (Flexbox & CSS Grid)
+- **Interactivity:** Lightweight Vanilla JavaScript for smooth scrolling and interactive skill-project highlighting
+- **Responsiveness:** Fluid layouts using CSS clamp to support mobile, tablet, and desktop viewports
 
-## 📄 Resume
+---
 
-A comprehensive CV is available in the assets folder and can be accessed directly from the portfolio page.
+## 🤝 Let's Connect!
+
+I am open to engineering leadership, senior mobile roles, or consulting opportunities in fintech and mobile engineering.
+
+- **Email:** wildanafian8@gmail.com
+- **LinkedIn:** [linkedin.com/in/wildanafian](https://linkedin.com/in/wildanafian)
+- **GitHub:** [github.com/Wildanafian](https://github.com/Wildanafian)

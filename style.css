@@ -236,14 +236,24 @@ nav {
   font-family: var(--mono);
   font-size: 14px;
   letter-spacing: 0.04em;
-  color: var(--text2);
-  border: 1px solid var(--border2);
+  color: var(--accent);
+  background: var(--bg2);
+  border: 1px solid rgba(2, 132, 199, 0.35);
   padding: 12px 28px;
   border-radius: 6px;
-  transition: color 0.2s, border-color 0.2s;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.06);
+  transition: color 0.2s, border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.btn-secondary:hover { color: var(--text); border-color: var(--text3); }
+.btn-secondary:hover {
+  color: var(--accent2);
+  border-color: var(--accent);
+  background-color: var(--accent-light);
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.12);
+}
 
 .hero-socials {
   display: flex; gap: 1rem;
